@@ -78,52 +78,59 @@ export const assets = {
 
 export const workData = [
   {
-    title: "Frontend project",
-    description: "Web Design",
+    title: "Frontend Dev",
+    description: "University Website",
     bgImage: "/work-1.png",
+    link: "" +
+        "https://euricodande.github.io/university-website/"
   },
   {
-    title: "Geo based app",
-    description: "Mobile App",
+    title: "Full-stack Dev",
+    description: "RM Blog",
     bgImage: "/work-2.png",
+    link: "https://euricodande.github.io/blog-website/index.html"
   },
   {
-    title: "Photography site",
-    description: "Web Design",
+    title: "Android Dev",
+    description: "Garage Management",
     bgImage: "/work-3.png",
+    link: "#"
   },
   {
-    title: "UI/UX designing",
-    description: "UI/UX Design",
+    title: "UI/UX Design",
+    description: "Bank Management",
     bgImage: "/work-4.png",
+    link: "https://www.figma.com/design/Uo63zIqOQEOYBHTPITrZeo/Junior-Devs---?node-id=0-1&t=u1J2jt08LArPxQXl-1"
   },
 ];
 
 export const serviceData = [
   {
     icon: assets.web_icon,
-    title: "Web design",
-    description: "Web development is the process of building, programming...",
+    title: "Web Development",
+    description:
+        "Building responsive, scalable, and modern web applications using the latest technologies.",
     link: "",
   },
   {
     icon: assets.mobile_icon,
-    title: "Mobile app",
+    title: "Mobile Development",
     description:
-      "Mobile app development involves creating software for mobile devices...",
+        "Creating intuitive cross-platform mobile applications with a focus on performance and usability.",
     link: "",
   },
   {
     icon: assets.ui_icon,
-    title: "UI/UX design",
+    title: "Software Design",
     description:
-      "UI/UX design focuses on creating a seamless user experience...",
+        "Designing reliable, maintainable, and scalable software solutions to solve real-world problems.",
     link: "",
   },
   {
     icon: assets.graphics_icon,
-    title: "Graphics design",
-    description: "Creative design solutions to enhance visual communication...",
+    title: "UI/UX Design",
+    description:
+        "Crafting clean, user-friendly interfaces that deliver engaging and accessible user experiences.",
     link: "",
   },
 ];
@@ -133,19 +140,19 @@ export const infoList = [
     icon: assets.code_icon,
     iconDark: assets.code_icon_dark,
     title: "Languages",
-    description: "HTML, CSS, JavaScript React Js, Next Js",
+    description: "HTML, CSS, JavaScript, React Js, Next Js, Java, Spring Boot, TypeScript, SQL, C#, Python",
   },
   {
     icon: assets.edu_icon,
     iconDark: assets.edu_icon_dark,
     title: "Education",
-    description: "B.Tech in Computer Science",
+    description: "Final-year student in Bachelor of Computer Science in Software Engineering at NUST",
   },
   {
     icon: assets.project_icon,
     iconDark: assets.project_icon_dark,
     title: "Projects",
-    description: "Built more than 5 projects",
+    description: "Built more than 5 projects with different programming languages and technologies",
   },
 ];
 
