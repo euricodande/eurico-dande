@@ -109,13 +109,13 @@ The main purpose of this project is to create a professional online presence whi
 
 ## Live Demo
 
-Live site: [#]
+Live site: [Portfolio](https://eurico-dande.vercel.app/)
 
 ## Author
 
 **Eurico Dande**
 Computer Science Student | Software Engineering Strand </br>
-LinkedIn: [Eurico Dande](https://www.linkedin.com/in/eurico-dande-22237223b/)]
+LinkedIn: [Eurico Dande](https://www.linkedin.com/in/eurico-dande-22237223b/)
 
 ## License
 
