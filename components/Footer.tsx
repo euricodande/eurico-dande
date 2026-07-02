@@ -5,7 +5,8 @@ import {useTheme} from "@/app/context/ThemeContext";
 
 const Footer = () => {
 
-    const {isDarkMode, setIsDarkMode} = useTheme();
+    const {isDarkMode} = useTheme();
+    const year = new Date().getFullYear();
 
     return (
         <footer className={"mt-20"}>
@@ -19,7 +20,7 @@ const Footer = () => {
             </div>
 
             <div className={"text-center sm:flex items-center justify-between border-t border-gray-400 mx-[10%] m-12 py-6"}>
-                <p>&copy; 2026 Eurico Dande. All rights reserved.</p>
+                <p>&copy; {year} Eurico Dande. All rights reserved.</p>
                 <ul className={"flex items-center gap-10 justify-center mt-4 sm:mt-0"}>
                     <li><a target={"_blank"} href={"https://github.com/euricodande"}>GitHub</a></li>
                     <li><a target={"_blank"} href={"https://www.linkedin.com/in/eurico-dande-22237223b/"}>LinkedIn</a></li>

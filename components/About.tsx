@@ -55,7 +55,7 @@ const About = () => {
                                whileInView={{opacity: 1}}
                                transition={{duration: 0.8, delay: 1}}>
                         {infoList.map(({icon, iconDark, title, description}, index) => (
-                            <motion.li className={"border-[0.5px] border-gray-400 rounded-xl p-6 cursor-pointer " +
+                            <motion.li className={"border-[0.5px] border-gray-400 rounded-xl p-6 " +
                                 "hover:bg-light-hover hover:-translate-y-1 duration-500 hover:shadow-card-black " +
                                 "dark:border-white dark:hover:shadow-white dark:hover:bg-dark-hover/50"} key={index}
                                 whileHover={{scale: 1.05}}>
@@ -77,7 +77,7 @@ const About = () => {
                     transition={{duration: 0.6, delay: 1.5}}>
                         {toolsData.map((tool, index) => (
                             <motion.li className={"flex items-center justify-center w-12 sm:w-14 aspect-square border " +
-                                "border-gray-400 rounded-lg cursor-pointer hover:-translate-y-1 duration-500"}
+                                "border-gray-400 rounded-lg hover:-translate-y-1 duration-500"}
                                 whileHover={{scale: 1.1}}
                                 key={index}>
                                 <Image src={tool} alt={"Tool"} className={"w-5 sm:w-7"} />

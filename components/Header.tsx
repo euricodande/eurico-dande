@@ -47,7 +47,7 @@ const Header = () => {
                     Contact me
                     <Image src={assets.right_arrow_white} alt={"Right arrow icon"} className={"w-4"}/>
                 </motion.a>
-                <motion.a href={"/sample-resume.pdf"}
+                <motion.a href={"/Eurico_Dande_CV.pdf"}
                    download={true}
                    initial={{y: 30, opacity: 0}}
                    whileInView={{y: 0, opacity: 1}}

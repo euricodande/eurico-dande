@@ -86,7 +86,7 @@ const Contact = () => {
                 <motion.button type="submit"
                         className={"py-3 px-8 w-max flex items-center justify-center gap-2 bg-black/80 text-white " +
                             "rounded-full mx-auto hover:bg-black duration-500 dark:bg-transparent dark:border-[0.5px] " +
-                            "dark:hover:bg-dark-hover"}
+                            "dark:hover:bg-dark-hover cursor-pointer"}
                         whileHover={{scale: 1.05}}
                         transition={{duration: 0.3}}>
                     Submit now <Image src={assets.right_arrow_white} alt={"Right arrow"} className={"w-4"} />
