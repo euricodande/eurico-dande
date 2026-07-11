@@ -9,6 +9,14 @@ const Navbar = () => {
     const sideMenuRef = useRef<HTMLUListElement | null>(null);
     const {isDarkMode, setIsDarkMode} = useTheme();
 
+    const navLinks = [
+        { label: "Home", href: "#top" },
+        { label: "About me", href: "#about" },
+        { label: "Services", href: "#services" },
+        { label: "My Work", href: "#work" },
+        { label: "Contact Me", href: "#contact" },
+    ];
+
     const openMenu = ()=> {
         sideMenuRef.current?.style.setProperty(
             "transform",
@@ -43,21 +51,13 @@ const Navbar = () => {
                     <Image src={isDarkMode? assets.logo : assets.logo} alt="Logo" className={'w-32 cursor-pointer mr-14'} />
                 </a>
                 <ul className={`hidden md:flex items-center gap-6 lg:gap-8 rounded-full px-12 py-2 ${isScrolled? "" : "bg-white/50 shadow-sm dark:border dark:border-white/50 dark:bg-transparent"}`}>
-                    <li>
-                        <a className={"font-inter text-sm"} href="#top">Home</a>
-                    </li>
-                    <li>
-                        <a className={"font-inter text-sm"} href="#about">About me</a>
-                    </li>
-                    <li>
-                        <a className={"font-inter text-sm"} href="#services">Services</a>
-                    </li>
-                    <li>
-                        <a className={"font-inter text-sm"} href="#work">My Work</a>
-                    </li>
-                    <li>
-                        <a className={"font-inter text-sm"} href="#contact">Contact Me</a>
-                    </li>
+                    {
+                        navLinks.map((link) => (
+                            <li key={link.href}>
+                                <a className={"font-inter text-sm hover:text-purple-600 dark:hover:text-purple-400"} href={link.href}>{link.label}</a>
+                            </li>
+                        ))
+                    }
                 </ul>
 
                 <div className={"flex gap-4"}>
@@ -66,7 +66,7 @@ const Navbar = () => {
                         <Image src={isDarkMode? assets.sun_icon : assets.moon_icon} alt={"Theme switch icon"} className={"w-6"}></Image>
                     </button>
 
-                    <a href="#contact" className={"hidden lg:flex items-center gap-3 px-7 py-2 border border-gray-500 rounded-full ml-4 font-inter text-sm dark:border-white/50"}>
+                    <a href="#contact" className={"hidden lg:flex items-center gap-3 px-7 py-2 border border-gray-500 rounded-full ml-4 font-inter text-sm hover:bg-purple-300 dark:border-white/50 dark:hover:bg-dark-hover"}>
                         Contact
                         <Image src={isDarkMode? assets.arrow_icon_dark : assets.arrow_icon} alt={"Arrow Icon"} className={'w-3'} />
                     </a>
@@ -85,21 +85,13 @@ const Navbar = () => {
                     <div className={"absolute right-6 top-6"}>
                         <Image src={isDarkMode? assets.close_white : assets.close_black} alt={"Close menu icon"} className={"w-5 cursor-pointer"} />
                     </div>
-                    <li>
-                        <a className={"font-inter text-sm"} href="#top">Home</a>
-                    </li>
-                    <li>
-                        <a className={"font-inter text-sm"} href="#about">About me</a>
-                    </li>
-                    <li>
-                        <a className={"font-inter text-sm"} href="#services">Services</a>
-                    </li>
-                    <li>
-                        <a className={"font-inter text-sm"} href="#work">My Work</a>
-                    </li>
-                    <li>
-                        <a className={"font-inter text-sm"} href="#contact">Contact Me</a>
-                    </li>
+                    {
+                        navLinks.map((link) => (
+                            <li key={link.href}>
+                                <a className={"font-inter text-sm"} href={link.href}>{link.label}</a>
+                            </li>
+                        ))
+                    }
                 </ul>
             </nav>
         </>

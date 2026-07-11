@@ -39,7 +39,7 @@ const Header = () => {
             <div className={"flex flex-col sm:flex-row items-center gap-4 mt-4"}>
                 <motion.a href={"#contact"}
                    className={"px-10 py-3 border border-gray-500 rounded-full bg-black text-white flex " +
-                       "items-center gap-2 dark:bg-transparent"}
+                       "items-center gap-2 dark:bg-transparent dark:hover:bg-dark-hover"}
                    initial={{y: 30, opacity: 0}}
                    whileInView={{y: 0, opacity: 1}}
                    transition={{duration: 0.6, delay: 1}}
@@ -53,7 +53,7 @@ const Header = () => {
                    whileInView={{y: 0, opacity: 1}}
                    transition={{duration: 0.6, delay: 1.2}}
                    className={"px-10 py-3 border border-gray-500 rounded-full flex items-center gap-2 bg-white " +
-                       "dark:text-black"}
+                       "dark:text-black hover:bg-purple-300 dark:hover:border-dark-hover"}
                 >
                     My resume
                     <Image src={assets.download_icon} alt={"Download icon"} className={"w-4"}/>
