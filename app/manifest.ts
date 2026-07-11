@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { assets } from "@/assets/assets";
 
 export default function manifest(): MetadataRoute.Manifest {
     return {
@@ -12,12 +13,12 @@ export default function manifest(): MetadataRoute.Manifest {
         theme_color: "#000000",
         icons: [
             {
-                src: "/icon-192.png",
+                src: assets.logo_dark.src,
                 sizes: "192x192",
                 type: "image/png",
             },
             {
-                src: "/icon-512.png",
+                src: assets.logo.src,
                 sizes: "512x512",
                 type: "image/png",
             },
