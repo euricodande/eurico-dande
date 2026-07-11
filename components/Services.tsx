@@ -26,8 +26,8 @@ const Services = () => {
               initial={{opacity: 0}}
               whileInView={{opacity: 1}}
               transition={{duration: 0.5, delay: 0.7}}>
-                My skills range from creating desktop applications to web applications. I am very versatile and learn
-                quickly, as I am always trying to do and be better; in short, I'd say I am a real mystery box.
+                My skills range from creating desktop applications to web applications. I am highly adaptable and
+                thrive in dynamic environments.
             </motion.p>
 
             <motion.div className={"grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-6 my-10"}
