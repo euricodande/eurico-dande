@@ -61,7 +61,8 @@ const Navbar = () => {
                 </ul>
 
                 <div className={"flex gap-4"}>
-                    <button onClick={() => setIsDarkMode(!isDarkMode)}>
+                    <button onClick={() => setIsDarkMode(!isDarkMode)}
+                    aria-label={"Toggle Dark Mode"}>
                         <Image src={isDarkMode? assets.sun_icon : assets.moon_icon} alt={"Theme switch icon"} className={"w-6"}></Image>
                     </button>
 
@@ -70,7 +71,8 @@ const Navbar = () => {
                         <Image src={isDarkMode? assets.arrow_icon_dark : assets.arrow_icon} alt={"Arrow Icon"} className={'w-3'} />
                     </a>
 
-                    <button className={"block md:hidden ml-3"} onClick={openMenu}>
+                    <button className={"block md:hidden ml-3"} onClick={openMenu}
+                    aria-label={"Open or Close Menu"}>
                         <Image src={isDarkMode? assets.menu_white : assets.menu_black} alt={"Menu Icon"} className={"w-6"} />
                     </button>
                 </div>
